@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-forest-900 bg-white antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-forest-700 px-7 py-3.5 text-sm font-bold tracking-wide text-white uppercase shadow-md shadow-forest-900/20 transition-all duration-300 hover:bg-forest-800 hover:shadow-lg hover:shadow-forest-900/30 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 px-7 py-3.5 text-sm font-bold tracking-wide text-forest-950 uppercase shadow-md shadow-gold-900/20 transition-all duration-300 hover:bg-gold-400 hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-forest-600 focus-visible:ring-offset-2;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-forest-700 bg-transparent px-7 py-3 text-sm font-bold tracking-wide text-forest-800 uppercase transition-all duration-300 hover:bg-forest-700 hover:text-white hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 focus-visible:ring-offset-2;
+  }
+  .section-label {
+    @apply inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.22em] text-gold-700;
+  }
+  .section-label::before {
+    content: '';
+    @apply inline-block h-px w-8 bg-gold-500;
+  }
+  .section-label-centered::after {
+    content: '';
+    @apply inline-block h-px w-8 bg-gold-500;
+  }
+  .card {
+    @apply rounded-2xl border border-sage-200/70 bg-white shadow-sm transition-shadow duration-300;
+  }
+  .card-hover {
+    @apply hover:shadow-xl hover:shadow-forest-900/10 hover:-translate-y-1 transition-all duration-300;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-sage-300 bg-sage-50/50 px-4 py-3 text-sm text-forest-900 placeholder:text-sage-500 focus:border-forest-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600/20 transition;
+  }
+  .input-label {
+    @apply block text-xs font-bold uppercase tracking-wider text-forest-800 mb-1.5;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+::selection {
+  @apply bg-gold-300 text-forest-950;
+}
